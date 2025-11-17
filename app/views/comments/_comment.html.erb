@@ -1,0 +1,12 @@
+<div style="border-bottom:1px solid #ddd; padding:0.5rem 0;">
+  <p>
+    <strong><%= comment.author_name %></strong>
+    <span style="color:#777;">&mdash; <%= comment.created_at.strftime("%Y-%m-%d %H:%M") %></span>
+  </p>
+  <p><%= simple_format(comment.body) %></p>
+
+  <p>
+    <%= link_to "Delete", post_comment_path(comment.post, comment),
+                data: { turbo_method: :delete, turbo_confirm: "Delete this comment?" } %>
+  </p>
+</div>

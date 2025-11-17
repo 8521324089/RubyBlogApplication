@@ -1,0 +1,19 @@
+<h2>Welcome to RubyBlogApplication</h2>
+
+<p>This is a simple blog application built with Ruby on Rails and PostgreSQL.</p>
+
+<h3>Latest Posts</h3>
+
+<% if @latest_posts.any? %>
+  <ul>
+    <% @latest_posts.each do |post| %>
+      <li>
+        <strong><%= link_to post.title, post_path(post) %></strong>
+        <span style="color:#777;">&mdash; <%= post.created_at.strftime("%Y-%m-%d %H:%M") %></span>
+      </li>
+    <% end %>
+  </ul>
+  <p><%= link_to "View all posts", posts_path %></p>
+<% else %>
+  <p>No posts yet. <%= link_to "Create your first post", new_post_path %>.</p>
+<% end %>

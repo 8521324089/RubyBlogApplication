@@ -1,0 +1,18 @@
+current directory: /Users/anjalikumari/RubyBlogApplication/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+/opt/homebrew/opt/ruby/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /Users/anjalikumari/RubyBlogApplication/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20251115-31024-3qbxo5 sitelibdir\=./.gem.20251115-31024-3qbxo5 clean
+
+current directory: /Users/anjalikumari/RubyBlogApplication/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20251115-31024-3qbxo5 sitelibdir\=./.gem.20251115-31024-3qbxo5
+compiling cruby.c
+linking shared-object skiptrace/internal/cruby.bundle
+
+current directory: /Users/anjalikumari/RubyBlogApplication/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20251115-31024-3qbxo5 sitelibdir\=./.gem.20251115-31024-3qbxo5 install
+/usr/bin/install -c -m 0755 cruby.bundle ./.gem.20251115-31024-3qbxo5/skiptrace/internal
+
+current directory: /Users/anjalikumari/RubyBlogApplication/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20251115-31024-3qbxo5 sitelibdir\=./.gem.20251115-31024-3qbxo5 clean

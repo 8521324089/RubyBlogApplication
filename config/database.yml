@@ -1,0 +1,37 @@
+# PostgreSQL. Versions 9.3 and up are supported.
+
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  max_connections: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
+  username: postgres       # ← your PostgreSQL username
+  password: root           # ← your PostgreSQL password
+  host: localhost          # ← ensure Rails connects over TCP
+  port: 5432               # ← default PG port
+
+development:
+  <<: *default
+  database: ruby_blog_application_development
+
+test:
+  <<: *default
+  database: ruby_blog_application_test
+
+production:
+  primary: &primary_production
+    <<: *default
+    database: ruby_blog_application_production
+    username: postgres
+    password: root
+  cache:
+    <<: *primary_production
+    database: ruby_blog_application_production_cache
+    migrations_paths: db/cache_migrate
+  queue:
+    <<: *primary_production
+    database: ruby_blog_application_production_queue
+    migrations_paths: db/queue_migrate
+  cable:
+    <<: *primary_production
+    database: ruby_blog_application_production_cable
+    migrations_paths: db/cable_migrate

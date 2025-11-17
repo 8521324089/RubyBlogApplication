@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>RubyBlogApplication</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
+    <%= javascript_include_tag "application", "data-turbo-track": "reload", defer: true %>
+  </head>
+
+  <body>
+    <header style="padding: 1rem; background:#222; color:white;">
+      <div style="max-width: 960px; margin:0 auto; display:flex; justify-content:space-between; align-items:center;">
+        <h1 style="margin:0; font-size:1.4rem;">
+          <%= link_to "RubyBlogApplication", root_path, style: "color:white; text-decoration:none;" %>
+        </h1>
+        <nav>
+          <%= link_to "Home", root_path, style: "color:white; margin-right:1rem;" %>
+          <%= link_to "Posts", posts_path, style: "color:white;" %>
+        </nav>
+      </div>
+    </header>
+
+    <main style="max-width:960px; margin:1.5rem auto;">
+      <% if notice %>
+        <p style="padding:0.5rem 1rem; background:#e6ffed; border:1px solid #7ac99b;"><%= notice %></p>
+      <% end %>
+      <% if alert %>
+        <p style="padding:0.5rem 1rem; background:#ffecec; border:1px solid #f5a3a3;"><%= alert %></p>
+      <% end %>
+
+      <%= yield %>
+    </main>
+  </body>
+</html>

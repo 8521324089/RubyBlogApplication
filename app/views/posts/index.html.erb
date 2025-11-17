@@ -1,0 +1,20 @@
+<h2>All Posts</h2>
+
+<p><%= link_to "New Post", new_post_path, class: "btn" %></p>
+
+<% if @posts.any? %>
+  <ul>
+    <% @posts.each do |post| %>
+      <li style="margin-bottom: 1rem;">
+        <h3><%= link_to post.title, post_path(post) %></h3>
+        <p style="color:#777;">
+          By <%= post.author_name.presence || "Unknown" %> |
+          <%= post.created_at.strftime("%Y-%m-%d %H:%M") %>
+        </p>
+        <p><%= truncate(post.content, length: 150) %></p>
+      </li>
+    <% end %>
+  </ul>
+<% else %>
+  <p>No posts found.</p>
+<% end %>

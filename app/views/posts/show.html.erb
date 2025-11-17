@@ -1,0 +1,22 @@
+<h2><%= @post.title %></h2>
+<p style="color:#777;">
+  By <%= @post.author_name.presence || "Unknown" %> |
+  <%= @post.created_at.strftime("%Y-%m-%d %H:%M") %>
+</p>
+
+<p><%= simple_format(@post.content) %></p>
+
+<p>
+  <%= link_to "Edit", edit_post_path(@post) %> |
+  <%= link_to "Back", posts_path %> |
+  <%= link_to "Delete", post_path(@post), data: { turbo_method: :delete, turbo_confirm: "Are you sure?" } %>
+</p>
+
+<hr/>
+
+<h3>Comments</h3>
+
+<%= render @comments %>
+
+<h4>Add a comment</h4>
+<%= render "comments/form", post: @post, comment: @comment %>

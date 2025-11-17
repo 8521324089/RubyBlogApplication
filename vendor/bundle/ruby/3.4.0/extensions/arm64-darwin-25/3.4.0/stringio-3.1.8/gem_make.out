@@ -1,0 +1,19 @@
+current directory: /Users/anjalikumari/RubyBlogApplication/vendor/bundle/ruby/3.4.0/gems/stringio-3.1.8/ext/stringio
+/opt/homebrew/opt/ruby/bin/ruby extconf.rb
+checking for rb_io_mode_t in ruby/io.h... no
+creating Makefile
+
+current directory: /Users/anjalikumari/RubyBlogApplication/vendor/bundle/ruby/3.4.0/gems/stringio-3.1.8/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251115-31024-5h7w8y sitelibdir\=./.gem.20251115-31024-5h7w8y clean
+
+current directory: /Users/anjalikumari/RubyBlogApplication/vendor/bundle/ruby/3.4.0/gems/stringio-3.1.8/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251115-31024-5h7w8y sitelibdir\=./.gem.20251115-31024-5h7w8y
+compiling stringio.c
+linking shared-object stringio.bundle
+
+current directory: /Users/anjalikumari/RubyBlogApplication/vendor/bundle/ruby/3.4.0/gems/stringio-3.1.8/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251115-31024-5h7w8y sitelibdir\=./.gem.20251115-31024-5h7w8y install
+/usr/bin/install -c -m 0755 stringio.bundle ./.gem.20251115-31024-5h7w8y
+
+current directory: /Users/anjalikumari/RubyBlogApplication/vendor/bundle/ruby/3.4.0/gems/stringio-3.1.8/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251115-31024-5h7w8y sitelibdir\=./.gem.20251115-31024-5h7w8y clean

@@ -1,0 +1,18 @@
+current directory: /Users/anjalikumari/RubyBlogApplication/vendor/bundle/ruby/3.4.0/gems/racc-1.8.1/ext/racc/cparse
+/opt/homebrew/opt/ruby/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /Users/anjalikumari/RubyBlogApplication/vendor/bundle/ruby/3.4.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251115-31024-rmzsvd sitelibdir\=./.gem.20251115-31024-rmzsvd clean
+
+current directory: /Users/anjalikumari/RubyBlogApplication/vendor/bundle/ruby/3.4.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251115-31024-rmzsvd sitelibdir\=./.gem.20251115-31024-rmzsvd
+compiling cparse.c
+linking shared-object racc/cparse.bundle
+
+current directory: /Users/anjalikumari/RubyBlogApplication/vendor/bundle/ruby/3.4.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251115-31024-rmzsvd sitelibdir\=./.gem.20251115-31024-rmzsvd install
+/usr/bin/install -c -m 0755 cparse.bundle ./.gem.20251115-31024-rmzsvd/racc
+
+current directory: /Users/anjalikumari/RubyBlogApplication/vendor/bundle/ruby/3.4.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251115-31024-rmzsvd sitelibdir\=./.gem.20251115-31024-rmzsvd clean

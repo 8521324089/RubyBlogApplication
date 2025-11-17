@@ -1,0 +1,19 @@
+current directory: /Users/anjalikumari/RubyBlogApplication/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+/opt/homebrew/opt/ruby/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /Users/anjalikumari/RubyBlogApplication/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251115-31024-bkujsj sitelibdir\=./.gem.20251115-31024-bkujsj clean
+
+current directory: /Users/anjalikumari/RubyBlogApplication/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251115-31024-bkujsj sitelibdir\=./.gem.20251115-31024-bkujsj
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.bundle
+
+current directory: /Users/anjalikumari/RubyBlogApplication/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251115-31024-bkujsj sitelibdir\=./.gem.20251115-31024-bkujsj install
+/usr/bin/install -c -m 0755 debug.bundle ./.gem.20251115-31024-bkujsj/debug
+
+current directory: /Users/anjalikumari/RubyBlogApplication/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251115-31024-bkujsj sitelibdir\=./.gem.20251115-31024-bkujsj clean
